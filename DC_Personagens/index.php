@@ -44,7 +44,7 @@
                   </select>  <br>  
  
           <br>  <select name="Vilao" id="Vilao" class="form-control">
-                    <option value="0">Selecione 1 Héroi:</option>
+                    <option value="0">Selecione 1 Vilão:</option>
                     <option value="Coringa">Coringa</option>
                     <option value="Lex_Luthor">Lex Luthor</option>
                     <option value="Mulher_Gato">Mulher Gato</option>
