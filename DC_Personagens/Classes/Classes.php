@@ -16,6 +16,7 @@ abstract class Heroi{
     }
 }
 
+
 class Superman extends Heroi {
     public $forca = 180;
     public $defesa = 100;
@@ -31,6 +32,7 @@ class Superman extends Heroi {
       
     }
 }
+
 
 class Batman extends Heroi {
     public $forca = 70;
